@@ -1,0 +1,769 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://blog.dvdbuilder.com/</id>
+  <title>DVDBuilder™ Blog</title>
+  <updated>2026-11-26T19:32:39.899912+00:00</updated>
+  <link href="https://blog.dvdbuilder.com/"/>
+  <link href="https://blog.dvdbuilder.com/blog/atom.xml" rel="self"/>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-4/</id>
+    <title>DVDBuilder 3.4</title>
+    <updated>2017-11-13T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-4"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="story"&gt;
+&lt;h3&gt;Story&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-113] – subpicturePalette color indexes should be zero based&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-114] – Update AVBlocks to 2.3.0&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-115] – Update PrimoBurner to 4.7.1&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-4/"/>
+    <summary>[DVDB-113] – subpicturePalette color indexes should be zero based</summary>
+    <category term="news" label="news"/>
+    <published>2017-11-13T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-3-1/</id>
+    <title>DVDBuilder 3.3.1</title>
+    <updated>2016-04-01T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-3-1"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="story"&gt;
+&lt;h3&gt;Story&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-112] – Update bundled AVBlocks to 1.26 and PrimoBurner to 4.6.1&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-3-1/"/>
+    <summary>[DVDB-112] – Update bundled AVBlocks to 1.26 and PrimoBurner to 4.6.1</summary>
+    <category term="news" label="news"/>
+    <published>2016-04-01T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-3/</id>
+    <title>DVDBuilder 3.3</title>
+    <updated>2016-01-24T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-3"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-108] – Samples: Windows: Upgrade sample projects to Visual Studio 2015&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-109] – Samples: Windows: Deprecate the CLR2 .NET projects&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-110] – Update AVBlocks to 1.25&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-111] – Update PrimoBurner to 4.6&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-3/"/>
+    <summary>[DVDB-108] – Samples: Windows: Upgrade sample projects to Visual Studio 2015</summary>
+    <category term="news" label="news"/>
+    <published>2016-01-24T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-2-1/</id>
+    <title>DVDBuilder 3.2.1</title>
+    <updated>2015-05-30T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-2-1"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-81] – Samples: C++: Put the AVBlocks and PrimoBurner headers in the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;include&lt;/span&gt;&lt;/code&gt; directory&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-82] – Samples: Add the Slideshow sample to the .NET package&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-83] – Samples: Add README.md for all samples&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-85] – Update AVBlocks to 1.18&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-86] – Update PrimoBurner to 4.4.2&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-94] – Docs: Clarify the documentation of UnexpectedBitmapColor error&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-96] – Docs: Improve the documentation of the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;menu&amp;gt;&lt;/span&gt;&lt;/code&gt; element&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-99] – Samples: Rename the DVDAuthorCmd sample to BuildDvd&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-100] – Samples: Rename the VideoDVDCreator sample to VideoToDvd&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-102] – Samples: Rename the VideoRecorder sample to CameraToDVD&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-103] – Docs: Update the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;display&amp;gt;&lt;/span&gt;&lt;/code&gt; element documentation&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-87] – Unable to find an entry point named ‘DVDBuilder_setProject’ in DLL ‘DVDBuilder64.dll’.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-90] – Docs: DVD Project: The Description, Remarks, and Example sections are not visible for some XML elements&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-91] – Hang when using callback and InputDataStreamFactory, and Stream.Read returns -1&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-93] – Docs: The &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;menu&amp;gt;&lt;/span&gt;&lt;/code&gt; docs suggest that hex numbers can be used for xyzContrast attribute values.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-2-1/"/>
+    <summary>[DVDB-81] – Samples: C++: Put the AVBlocks and PrimoBurner headers in the include directory</summary>
+    <category term="news" label="news"/>
+    <published>2015-05-30T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-2/</id>
+    <title>DVDBuilder 3.2</title>
+    <updated>2015-02-10T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-2"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="new-feature"&gt;
+&lt;h3&gt;New Feature&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-68] – Ability to specify a file, or audio and video streams per &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;videoObject&amp;gt;&lt;/span&gt;&lt;/code&gt; element&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-67] – Docs: Document the way DVDBuilder rounds and handles chapter times&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-72] – Samples: VideoDVDCreator: Accept all file types that AVBlocks can handle as input&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-75] – Update AVBlocks to version 1.16&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-76] – Update PrimoBurner to version 4.4.1&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-78] – .NET: ErrorFacility enum has the wrong values for Mac and POSIX subsystems&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-2/"/>
+    <summary>[DVDB-68] – Ability to specify a file, or audio and video streams per &lt;videoObject&gt; element</summary>
+    <category term="news" label="news"/>
+    <published>2015-02-10T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-3-1/</id>
+    <title>DVDBuilder 3.1</title>
+    <updated>2014-11-24T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-3-1"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-50] – Allow to set chapter pauses in the DVD project&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-57] – C++, Replace DataStream with primo::Stream&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-47] – VideoRecorder sample threads race condition&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[DVDB-48] – Audio / Video sync issues when converting from 30fps to 25fps&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-3-1/"/>
+    <summary>[DVDB-50] – Allow to set chapter pauses in the DVD project</summary>
+    <category term="news" label="news"/>
+    <published>2014-11-24T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-2-3/</id>
+    <title>DVDBuilder 2.2.3</title>
+    <updated>2014-03-29T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-2-3"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-33] – Update PrimoBurner to 3.6.12&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-32] – Windows: C++: Binaries are not signed with Microsoft Authenticode.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-2-3/"/>
+    <summary>[OLDDVDB-33] – Update PrimoBurner to 3.6.12</summary>
+    <category term="news" label="news"/>
+    <published>2014-03-29T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-2-2/</id>
+    <title>DVDBuilder 2.2.2</title>
+    <updated>2014-01-30T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-2-2"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-21] – The sample VideoDVDCreator does not work with paths containing XML special chars.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-24] – The relative audio/video delay is not preserved in the output.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-26] – Audio / Video sync issues when converting from 30fps to 25fps&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-29] – C++: Deprecate Visual Studio 2008&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-30] – Update PrimoMpeg to 1.1.3&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-31] – Update PrimoBurner to 3.6.10&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-2-2/"/>
+    <summary>[OLDDVDB-21] – The sample VideoDVDCreator does not work with paths containing XML special chars.</summary>
+    <category term="news" label="news"/>
+    <published>2014-01-30T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/how-to-create-a-dvd-that-plays-in-a-loop/</id>
+    <title>How to create a DVD that plays in a loop</title>
+    <updated>2013-01-17T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="how-to-create-a-dvd-that-plays-in-a-loop"&gt;
+
+&lt;p&gt;With DVDBuilder, it is possible to create a DVD that plays in a loop. That can be done via the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;postNavigate&lt;/span&gt;&lt;/code&gt; attribute of the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;title&amp;gt;&lt;/span&gt;&lt;/code&gt; element. The &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;postNavigate&lt;/span&gt;&lt;/code&gt; attribute specifies the action to be taken after the title playback is completed.&lt;/p&gt;
+&lt;section id="example"&gt;
+&lt;h2&gt;Example&lt;/h2&gt;
+&lt;p&gt;This is a sample XML project that will play the file “movie.mpg” in a loop:&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;dvd&lt;/span&gt;&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"2.3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;xmlns=&lt;/span&gt;&lt;span class="s"&gt;"http://www.primosoftware.com/dvdbuilder/2.3"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoManager&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;firstPlayNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title = 1"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/videoManager&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;title&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;id=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;chapters=&lt;/span&gt;&lt;span class="s"&gt;"00:00:00;"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;postNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title = 1"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"movie.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/title&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/dvd&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/how-to-create-a-dvd-that-plays-in-a-loop/"/>
+    <summary>With DVDBuilder, it is possible to create a DVD that plays in a loop. That can be done via the postNavigate attribute of the &lt;title&gt; element. The postNavigate attribute specifies the action to be taken after the title playback is completed.</summary>
+    <category term="loop" label="loop"/>
+    <category term="project" label="project"/>
+    <published>2013-01-17T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/using-special-xml-characters-in-dvd-project-files/</id>
+    <title>Using special XML characters in DVD project files</title>
+    <updated>2013-01-12T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="using-special-xml-characters-in-dvd-project-files"&gt;
+
+&lt;p&gt;If you get “Invalid Project XML” error from DVDBuilder, check your final DVD project XML. Often the reason for that error is a file path that contains characters that are allowed in file names, but are reserved in XML.&lt;/p&gt;
+&lt;p&gt;For example look at line 7 of the following DVD project:&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;dvd&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"2.3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;xmlns=&lt;/span&gt;&lt;span class="s"&gt;"http://www.primosoftware.com/dvdbuilder/2.3"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoManager&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;firstPlayNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title=1;"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;title&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;id=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;chapters=&lt;/span&gt;&lt;span class="s"&gt;"00:00:00;"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"c:\documents &amp;amp; settings\1.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;pause=&lt;/span&gt;&lt;span class="s"&gt;"10"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"2.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;pause=&lt;/span&gt;&lt;span class="s"&gt;"0"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/title&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/dvd&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;The path in &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;videoObject&lt;/span&gt; &lt;span class="pre"&gt;file=&amp;quot;c:\documents&lt;/span&gt; &lt;span class="pre"&gt;&amp;amp;&lt;/span&gt; &lt;span class="pre"&gt;settings\1.mpg&amp;quot;&lt;/span&gt; &lt;span class="pre"&gt;pause=&amp;quot;10&amp;quot;/&amp;gt;&lt;/span&gt;&lt;/code&gt; contains the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;&lt;/span&gt;&lt;/code&gt; reserved XML character.&lt;/p&gt;
+&lt;p&gt;The workaround is to xml-escape your file names. So in our case the DVD project XML should be changed to:&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;dvd&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"2.3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;xmlns=&lt;/span&gt;&lt;span class="s"&gt;"http://www.primosoftware.com/dvdbuilder/2.3"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoManager&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;firstPlayNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title=1;"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;title&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;id=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;chapters=&lt;/span&gt;&lt;span class="s"&gt;"00:00:00;"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"c:\documents &amp;amp;amp; settings\1.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;pause=&lt;/span&gt;&lt;span class="s"&gt;"10"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"2.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;pause=&lt;/span&gt;&lt;span class="s"&gt;"0"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/title&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/dvd&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;We edited the file &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;attribute&lt;/span&gt;&lt;/code&gt; of the first &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;videoObject&amp;gt;&lt;/span&gt;&lt;/code&gt; and replaced the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;&lt;/span&gt;&lt;/code&gt; with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;amp;&lt;/span&gt;&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;There are five reserved XML characters that must be escaped. Here is a list of those characters:&lt;/p&gt;
+&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;quot;&lt;/span&gt;&lt;/code&gt; – U+0022 (34) – XML 1.0 double quotation mark. Escaped with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;quot;&lt;/span&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;&lt;/span&gt;&lt;/code&gt; – U+0026 (38) – XML 1.0 ampersand. Escaped with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;amp;&lt;/span&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;'&lt;/span&gt;&lt;/code&gt; – U+0027 (39) – XML 1.0 apostrophe. Escaped with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;apos;&lt;/span&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;&lt;/span&gt;&lt;/code&gt; – U+003C (60) – XML 1.0 less-than sign. Escaped with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;lt;&lt;/span&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;gt;&lt;/span&gt;&lt;/code&gt; – U+003E (62) – XML 1.0 greater-than sign. Escaped with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;amp;gt;&lt;/span&gt;&lt;/code&gt;&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/using-special-xml-characters-in-dvd-project-files/"/>
+    <summary>If you get “Invalid Project XML” error from DVDBuilder, check your final DVD project XML. Often the reason for that error is a file path that contains characters that are allowed in file names, but are reserved in XML.</summary>
+    <category term="project" label="project"/>
+    <category term="special-characters" label="special-characters"/>
+    <published>2013-01-12T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-and-primoburner-integration/</id>
+    <title>DVDBuilder and PrimoBurner integration</title>
+    <updated>2013-01-12T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-and-primoburner-integration"&gt;
+
+&lt;p&gt;If you use PrimoBurner and DVDBuilder together you might have device conflicts depending on how you obtain and use PrimoBurner Device objects. We suggest you follow these best practices for using DVDBuilder and PrimoBurner in a single application:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;Use the latest version of PrimoBurner. This is required in order to obtain exclusive access properly under Windows 7 and above. DVDBuilder 2.2.1 already ships with PrimoBurner 3.6.7, so you do not need to download PrimoBurner separately.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;For reliable burns, make sure that you obtain devices with exclusive access from PrimoBurner. That is required both when using PrimoBurner to write data discs, and when using the DVDBuilder and the VRDevicePlugin to record DVD-Video discs. Note that a request for exclusive device instance will fail if you already have an exclusive access to the device in question.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;In PrimoBurner, use non-exclusive device instances only to display device list and descriptions in the user interface. Then get an exclusive device instance before the actual burning and dispose it after you are done.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;In an advanced scenario, you can also obtain an exclusive device instance in PrimoBurner and then share the device handle with the VRDevicePlugin. To do that you will first get the device handle in PrimoBurner via the Device.Handle property and then pass the handle to the VRDevicePlugin.CreateDeviceFromHandle method in DVDBuilder.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-and-primoburner-integration/"/>
+    <summary>If you use PrimoBurner and DVDBuilder together you might have device conflicts depending on how you obtain and use PrimoBurner Device objects. We suggest you follow these best practices for using DVDBuilder and PrimoBurner in a single application:</summary>
+    <category term="PrimoBurner" label="PrimoBurner"/>
+    <published>2013-01-12T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/naming-dvdbuilder-2-2-1-installer-and-assemblies-after-the-clr-version/</id>
+    <title>Naming DVDBuilder 2.2.1 installer and assemblies after the CLR version</title>
+    <updated>2013-01-11T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="naming-dvdbuilder-2-2-1-installer-and-assemblies-after-the-clr-version"&gt;
+
+&lt;p&gt;In DVDBuilder 2.2.1 we changed the names of the .NET installers to reflect the supported CLR (Common Language Runtime) version.&lt;/p&gt;
+&lt;p&gt;For example:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;DVDBuilder.2.2.1.CLR2.VC90.Demo.Setup.msi&lt;/em&gt; replaces &lt;em&gt;DVDBuilder.2.1.3.Net20.Demo.Setup.msi&lt;/em&gt;, &lt;em&gt;DVDBuilder.2.1.3.Net30.Demo.Setup.msi&lt;/em&gt; and &lt;em&gt;DVDBuilder.2.1.3.Net35.Demo.Setup.msi&lt;/em&gt;. The CLR2.VC90 part of the name means that the version is for Common Language Runtime 2.0 and Visual Studio 2008.&lt;/p&gt;
+&lt;p&gt;In version 2.2.1 we also added CLR4 and Visual Studio 2010 / 2012 support. For example the 32 bit installer for CLR4 and Visual Studio 2010 / 2012 is &lt;em&gt;DVDBuilder.2.2.1.CLR4.VC100.Demo.Setup.msi&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The .NET assemblies also changed. The new assemblies are:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;DVDBuilder.clr2.dll.&lt;/em&gt; This replaces &lt;em&gt;DVDBuilder.NET.2.0.dll&lt;/em&gt;, &lt;em&gt;DVDBuilder.NET.3.0.dll&lt;/em&gt; and &lt;em&gt;DVDBuilder.NET.3.5.dll&lt;/em&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;DVDBuilder.clr2.x64.dll.&lt;/em&gt; This replaces &lt;em&gt;DVDBuilder.NET.2.0.x64.dll&lt;/em&gt;, &lt;em&gt;DVDBuilder.NET.3.0.x64.dll&lt;/em&gt; and &lt;em&gt;DVDBuilder.NET.3.5.x64.dll&lt;/em&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;DVDBuilder.clr4.dll.&lt;/em&gt; This is a new CLR4 assembly for use with 32Bit .NET 4 and .NET 4.5.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;em&gt;DVDBuilder.clr4.x64.dll.&lt;/em&gt; This is a new CLR4 assembly for use with 64Bit .NET 4 and .NET 4.5.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The CLR2 versions are compatible with .NET Framework 2.0, 3.0 and 3.5.&lt;/p&gt;
+&lt;p&gt;The CLR4 versions are compatible with .NET Framework 4.0 and 4.5.&lt;/p&gt;
+&lt;p&gt;DVDBuilder 2.2.1 can be downloaded from &lt;a class="reference external" href="http://www.dvdbuilder.com/download-try/" title="www.dvdbuilder.com"&gt;www.dvdbuilder.com&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/naming-dvdbuilder-2-2-1-installer-and-assemblies-after-the-clr-version/"/>
+    <summary>In DVDBuilder 2.2.1 we changed the names of the .NET installers to reflect the supported CLR (Common Language Runtime) version.</summary>
+    <category term=".net" label=".net"/>
+    <category term="dependencies" label="dependencies"/>
+    <category term="runtime" label="runtime"/>
+    <published>2013-01-11T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-2-1-is-out/</id>
+    <title>DVDBuilder 2.2.1 is out</title>
+    <updated>2013-01-10T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-2-1-is-out"&gt;
+
+&lt;section id="release-notes"&gt;
+&lt;h2&gt;Release Notes&lt;/h2&gt;
+&lt;section id="bug"&gt;
+&lt;h3&gt;Bug&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-6] – Video recording fails on HL-DT-ST, DVD-RAM GH15L&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-9] – Allow to create a device with non-exclusive access from the PrimoBurner plugin (VRPBDevice)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-17] – IVRDevice::Initialize() takes too much time if the device is already obtained with an exclusive access&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="improvement"&gt;
+&lt;h3&gt;Improvement&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-3] – Update DVDBuilder 2 to use latest PrimoBurner 3&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-8] – Add functionality to turn on/off the trace log in the PrimoBurner plugin (VRPBDevice)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-10] – Make sure that VideoRecorder writes only to aligned addresses when recording to optical device&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="task"&gt;
+&lt;h3&gt;Task&lt;/h3&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;[OLDDVDB-7] – Installers: Add a link to the online documentation and remove PDF and CHM help files.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-2-1-is-out/"/>
+    <summary>[OLDDVDB-6] – Video recording fails on HL-DT-ST, DVD-RAM GH15L</summary>
+    <category term="news" label="news"/>
+    <published>2013-01-10T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/hotfix-dvdbuilder-2-x-y-and-net-framework-4/</id>
+    <title>Hotfix: DVDBuilder 2.x.y and .NET Framework 4</title>
+    <updated>2012-08-27T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="hotfix-dvdbuilder-2-x-y-and-net-framework-4"&gt;
+
+&lt;blockquote&gt;
+&lt;div&gt;&lt;p&gt;UPDATE:&lt;br /&gt;
+Starting with DVDBuilder 2.2.1 this is no longer needed. DVDBuilder 2.2.1 and above comes with an installer for CLR4, .NET Framework 4.5, .NET Framework 4.0 and Visual Studio 2012 and 2010.&lt;/p&gt;
+&lt;/div&gt;&lt;/blockquote&gt;
+&lt;p&gt;To use the existing CLR2 version of DVDBuilder.NET in a .NET framework 4.0 / CLR4 application you must include the following snippet in your app.config file:&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;configuration&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;startup&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;useLegacyV2RuntimeActivationPolicy=&lt;/span&gt;&lt;span class="s"&gt;"true"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;supportedRuntime&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"v4.0"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;sku=&lt;/span&gt;&lt;span class="s"&gt;".NETFramework,Version=v4.0"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/startup&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/configuration&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;This will not be required for the next version of DVDBuilder. The new DVDBuilder will support .NET 4 / 4.5 out of the box.&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/hotfix-dvdbuilder-2-x-y-and-net-framework-4/"/>
+    <summary>UPDATE:&lt;br /&gt;
+\\
+Starting with DVDBuilder 2.2.1 this is no longer needed. DVDBuilder 2.2.1 and above comes with an installer for CLR4, .NET Framework 4.5, .NET Framework 4.0 and Visual Studio 2012 and 2010.</summary>
+    <category term=".net" label=".net"/>
+    <published>2012-08-27T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/change-subtitles-color-using-dvdbuilder/</id>
+    <title>How to change the subtitles color using DVDBuilder</title>
+    <updated>2010-11-24T00:00:00-08:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="how-to-change-the-subtitles-color-using-dvdbuilder"&gt;
+
+&lt;p&gt;In order to change the subtitles color it is necessary to know the color indexes that are used in the subpicture stream and then to define those colors in the subpicture palette.&lt;/p&gt;
+&lt;section id="details"&gt;
+&lt;h2&gt;Details&lt;/h2&gt;
+&lt;p&gt;The DVD subtitles are placed in a subpicture stream in an MPEG-2 file.&lt;/p&gt;
+&lt;p&gt;The subpicture stream contains a series of bitmaps in which the colors are defined not as absolute colors but as indexes from a color palette.&lt;/p&gt;
+&lt;p&gt;The color palette contains 16 colors and can be defined using the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;subpicturePalette&amp;gt;&lt;/span&gt;&lt;/code&gt; tag in DVDBuilder. The color indexes are numbered from 0 to 15.&lt;/p&gt;
+&lt;p&gt;The undefined colors (indexes) in the subpicture palette default to white. Each subtitle bitmap uses up to 4 color indexes from this subpicture palette.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="example"&gt;
+&lt;h2&gt;Example&lt;/h2&gt;
+&lt;p&gt;If the subpicture stream uses color indexes 7 and 8, then the DVDBuilder project will look like this:&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;dvd&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"2.3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;xmlns=&lt;/span&gt;&lt;span class="s"&gt;"http://www.primosoftware.com/dvdbuilder/2.3"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoManager&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;firstPlayNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title=1;"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;subpictureStreams&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;stream&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;languageCode=&lt;/span&gt;&lt;span class="s"&gt;"EN"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;mpegStreamID=&lt;/span&gt;&lt;span class="s"&gt;"0xBD"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;mpegSubstreamID=&lt;/span&gt;&lt;span class="s"&gt;"0x20"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/subpictureStreams&amp;gt;&lt;/span&gt;
+
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;title&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;id=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;chapters=&lt;/span&gt;&lt;span class="s"&gt;"00:00:00"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;subpicturePalette&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"0"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"2"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"4"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"5"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"6"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"7"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#FF0000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="cm"&gt;&amp;lt;!-- red --&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"8"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#00FF00"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="cm"&gt;&amp;lt;!-- green --&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"9"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"10"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"11"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"12"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"13"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"14"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;color&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;index=&lt;/span&gt;&lt;span class="s"&gt;"15"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;value=&lt;/span&gt;&lt;span class="s"&gt;"#000000"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/subpicturePalette&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"movie.mpg"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/title&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/dvd&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;If the subtitles in this sample are &lt;a class="reference external" href="http://wiki.dvdbuilder.com/dvd-projects/subtitles/subtitle-format"&gt;designed&lt;/a&gt;, so that color index 7 represents the main color (fill) and color index 8 represents the outline. The result will be &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;red&lt;/span&gt;&lt;/code&gt; text with &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;green&lt;/span&gt;&lt;/code&gt; outline.&lt;/p&gt;
+&lt;p&gt;The subtitle color is also affected by the pixel contrast (transparency). The effective color can be a mix of the color coming from the subpicture palette and the color of the video content.&lt;/p&gt;
+&lt;p&gt;Both subpicture transparency and color indexes are part of the subpicture stream and cannot be changed by DVDBuilder. DVDBuilder only remaps the already used color indexes to different colors.&lt;/p&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/change-subtitles-color-using-dvdbuilder/"/>
+    <summary>In order to change the subtitles color it is necessary to know the color indexes that are used in the subpicture stream and then to define those colors in the subpicture palette.</summary>
+    <category term="project" label="project"/>
+    <category term="subtitles" label="subtitles"/>
+    <published>2010-11-24T00:00:00-08:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-1-2-has-been-released/</id>
+    <title>DVDBuilder 2.1.2 has been released</title>
+    <updated>2010-10-26T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-1-2-has-been-released"&gt;
+
+&lt;section id="enhancements"&gt;
+&lt;h2&gt;Enhancements&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;TFS-1775: Added Virtual Machine (VM) commands&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-1-2-has-been-released/"/>
+    <summary>TFS-1775: Added Virtual Machine (VM) commands</summary>
+    <category term="news" label="news"/>
+    <published>2010-10-26T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-1-1-released/</id>
+    <title>DVDBuilder 2.1.1 has been released</title>
+    <updated>2010-09-01T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-1-1-has-been-released"&gt;
+
+&lt;p&gt;There is a new SubpictureEncoder interface for producing DVD subtitle streams from &lt;a class="reference external" href="http://wiki.dvdbuilder.com/dvd-projects/subtitles/subtitle-format"&gt;STL subtitle format&lt;/a&gt;. The STL format was initially developed by Spruce Technologies and is currently used by Apple DVD Studio Pro.&lt;/p&gt;
+&lt;p&gt;In addition, elementary audio, video and subpicture streams can now be used as input in DVDBuilder XML projects.&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-1-1-released/"/>
+    <summary>There is a new SubpictureEncoder interface for producing DVD subtitle streams from STL subtitle format. The STL format was initially developed by Spruce Technologies and is currently used by Apple DVD Studio Pro.</summary>
+    <category term="elementary-streams" label="elementary-streams"/>
+    <category term="news" label="news"/>
+    <category term="stl" label="stl"/>
+    <category term="subtitles" label="subtitles"/>
+    <published>2010-09-01T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/sample-dvdbuilder-project-uses-elementary-streams/</id>
+    <title>A sample DVDBuilder project that uses elementary streams</title>
+    <updated>2010-08-21T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="a-sample-dvdbuilder-project-that-uses-elementary-streams"&gt;
+
+&lt;p&gt;The following example defines a DVD that has one title made of a video object using audio/video elementary streams. Note that the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;version&lt;/span&gt;&lt;/code&gt; attribute in the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;dvd&amp;gt;&lt;/span&gt;&lt;/code&gt; tag is set to &lt;em&gt;2.3&lt;/em&gt;, because the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;audioStream&amp;gt;&lt;/span&gt;&lt;/code&gt; and &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;videoStream&amp;gt;&lt;/span&gt;&lt;/code&gt; tags require DVDBuilder 2.2 or later.&lt;/p&gt;
+&lt;div class="highlight-xml notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;dvd&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;version=&lt;/span&gt;&lt;span class="s"&gt;"2.3"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;xmlns=&lt;/span&gt;&lt;span class="s"&gt;"http://www.primosoftware.com/dvdbuilder/2.3"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoManager&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;firstPlayNavigate=&lt;/span&gt;&lt;span class="s"&gt;"Title=1;"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;audioStreams&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;stream&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;languageCode=&lt;/span&gt;&lt;span class="s"&gt;"EN"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;mpegStreamID=&lt;/span&gt;&lt;span class="s"&gt;"0xC0"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;mpegSubstreamID=&lt;/span&gt;&lt;span class="s"&gt;"0x00"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/audioStreams&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;title&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;id=&lt;/span&gt;&lt;span class="s"&gt;"1"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;chapters=&lt;/span&gt;&lt;span class="s"&gt;"00:00:00"&lt;/span&gt;&lt;span class="nt"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoObject&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;audioStream&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"movie1.mpa"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;format=&lt;/span&gt;&lt;span class="s"&gt;"MPA"&lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;videoStream&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="na"&gt;file=&lt;/span&gt;&lt;span class="s"&gt;"movie1.mpv"&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nt"&gt;/&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/videoObject&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/title&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titles&amp;gt;&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nt"&gt;&amp;lt;/titleSet&amp;gt;&lt;/span&gt;
+&lt;span class="nt"&gt;&amp;lt;/dvd&amp;gt;&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;For more information, see &lt;a class="reference external" href="http://doc.dvdbuilder.com/net/latest/video_object_xml_element_page.html"&gt;&lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;&amp;lt;videoObject&amp;gt;&lt;/span&gt;&lt;/code&gt;&lt;/a&gt; in the DVDBuilder online documentation.&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/sample-dvdbuilder-project-uses-elementary-streams/"/>
+    <summary>The following example defines a DVD that has one title made of a video object using audio/video elementary streams. Note that the version attribute in the &lt;dvd&gt; tag is set to 2.3, because the &lt;audioStream&gt; and &lt;videoStream&gt; tags require DVDBuilder 2.2 or later.</summary>
+    <category term="elementary-streams" label="elementary-streams"/>
+    <category term="project" label="project"/>
+    <published>2010-08-21T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/setting-video-capture-format-directshow-net/</id>
+    <title>Setting the video capture format in DirectShow.NET</title>
+    <updated>2010-07-12T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="setting-the-video-capture-format-in-directshow-net"&gt;
+
+&lt;p&gt;Here is one way to set the video capture format in the &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;VideoRecorder&lt;/span&gt;&lt;/code&gt; sample (part of DVDBuilder.NET). Apart from the new code for setting the video capture format the only change in the original sample (in &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;RecorderForm.cs&lt;/span&gt;&lt;/code&gt;) is that the video filters are connected later, i.e. AFTER the video capture format is set using the code below.&lt;/p&gt;
+&lt;p&gt;The following piece of code sets the format of the capture device to color space I420, frame size 640×480 and frame rate of 25 fps:&lt;/p&gt;
+&lt;div class="highlight-csharp notranslate"&gt;&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="c1"&gt;// BEGIN: set video capture parameters&lt;/span&gt;
+&lt;span class="cm"&gt;/* NOTE: at this point the video filters are in the graph but they are not connected:&lt;/span&gt;
+&lt;span class="cm"&gt;[smart tee]  &lt;/span&gt;
+&lt;span class="cm"&gt;After the video capture format is set the filters will be connected manually&lt;/span&gt;
+&lt;span class="cm"&gt;*/&lt;/span&gt;
+&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;ms&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;captureGraph&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;FindInterface&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;PinCategory&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Capture&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;MediaType&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Video&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;                       &lt;/span&gt;&lt;span class="n"&gt;ms&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;videoInput&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;streamConfigId&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;out&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfigObj&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="n"&gt;DsError&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ThrowExceptionForHR&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfigObj&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;as&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;IAMStreamConfig&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="k"&gt;null&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="k"&gt;throw&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;COMException&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Cannot obtain IAMStreamConfig"&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+
+&lt;span class="c1"&gt;// enumerate the capabilities of the video capture device&lt;/span&gt;
+&lt;span class="c1"&gt;// This code looks for a specific video format:&lt;/span&gt;
+&lt;span class="c1"&gt;// colorspace I420, frame dimensions 640×480, frame rate of 25 fps&lt;/span&gt;
+&lt;span class="kt"&gt;int&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capsCount&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capSize&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;GetNumberOfCapabilities&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="k"&gt;out&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capsCount&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;out&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capSize&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="n"&gt;DsError&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ThrowExceptionForHR&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+
+&lt;span class="n"&gt;VideoInfoHeader&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;VideoInfoHeader&lt;/span&gt;&lt;span class="p"&gt;();&lt;/span&gt;
+&lt;span class="n"&gt;VideoStreamConfigCaps&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vsc&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;VideoStreamConfigCaps&lt;/span&gt;&lt;span class="p"&gt;();&lt;/span&gt;
+&lt;span class="n"&gt;IntPtr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;pSC&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;AllocHGlobal&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;capSize&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="n"&gt;AMMediaType&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;null&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="kt"&gt;int&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoFormatIndex&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="kt"&gt;long&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;frameInterval&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;10000000&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;25&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="c1"&gt;// 25 fps&lt;/span&gt;
+
+&lt;span class="k"&gt;for&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="kt"&gt;int&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;i&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;i&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capsCount&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;++&lt;/span&gt;&lt;span class="n"&gt;i&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="c1"&gt;// the video format is described in AMMediaType and VideoStreamConfigCaps&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;GetStreamCaps&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;i&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;out&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;pSC&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="n"&gt;DsError&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ThrowExceptionForHR&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="c1"&gt;// copy the unmanaged structures to managed in order to check the format&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;PtrToStructure&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;formatPtr&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;PtrToStructure&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;pSC&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vsc&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="c1"&gt;// log the video format&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="kt"&gt;string&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;capline&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;String&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Format&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"width:{0} height:{1} fps (min-max): {2}-{3}"&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;BmiHeader&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Width&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;BmiHeader&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Height&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="mi"&gt;10000000&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vsc&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MaxFrameInterval&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="mi"&gt;10000000&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vsc&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MinFrameInterval&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;Debug&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;WriteLine&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;capline&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="c1"&gt;// check colorspace&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;subType&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;DirectShowLib&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MediaSubType&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;I420&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="c1"&gt;// the video format has a range of supported frame rates (min-max)&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="c1"&gt;// check the required frame rate and frame size&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;BmiHeader&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Width&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;640&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt;
+&lt;span class="w"&gt;          &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;BmiHeader&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;Height&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;480&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&amp;amp;&lt;/span&gt;
+&lt;span class="w"&gt;          &lt;/span&gt;&lt;span class="n"&gt;vsc&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;MinFrameInterval&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;frameInterval&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;         &lt;/span&gt;&lt;span class="c1"&gt;// remember the index of the video format that we’ll use&lt;/span&gt;
+&lt;span class="w"&gt;         &lt;/span&gt;&lt;span class="n"&gt;videoFormatIndex&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;i&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;DsUtils&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;FreeAMMediaType&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="p"&gt;}&lt;/span&gt;
+
+&lt;span class="c1"&gt;// set the desired format to the video capture device&lt;/span&gt;
+&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;videoFormatIndex&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;!=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;GetStreamCaps&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;videoFormatIndex&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;out&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;pSC&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;DsError&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ThrowExceptionForHR&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="c1"&gt;// explicitly set the framerate since the default may not what we want&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;PtrToStructure&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;formatPtr&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;AvgTimePerFrame&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;frameInterval&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;StructureToPtr&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;vih&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;formatPtr&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;false&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;videoConfig&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;SetFormat&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;DsError&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;ThrowExceptionForHR&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;hr&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;DsUtils&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;FreeAMMediaType&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mt&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="p"&gt;}&lt;/span&gt;
+
+&lt;span class="n"&gt;Marshal&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;FreeHGlobal&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;pSC&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="c1"&gt;// END: set video capture parameters&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;This is just a sample that shows how to set the capture format. However the device may not support the required format (I420, 640x480, 25 fps). In a real-world scenario the code should look for the closest (but not exact) match or probably provide a choice among several supported formats.&lt;/p&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/setting-video-capture-format-directshow-net/"/>
+    <summary>Here is one way to set the video capture format in the VideoRecorder sample (part of DVDBuilder.NET). Apart from the new code for setting the video capture format the only change in the original sample (in RecorderForm.cs) is that the video filters are connected later, i.e. AFTER the video capture format is set using the code below.</summary>
+    <category term="DirectShow" label="DirectShow"/>
+    <category term="video-recording" label="video-recording"/>
+    <published>2010-07-12T00:00:00-07:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.dvdbuilder.com/dvdbuilder-2-0-7-released/</id>
+    <title>DVDBuilder 2.0.7 has been released</title>
+    <updated>2010-03-26T00:00:00-07:00</updated>
+    <author>
+      <name>DVDBuilder Team</name>
+    </author>
+    <content type="html">&lt;section id="dvdbuilder-2-0-7-has-been-released"&gt;
+
+&lt;p&gt;This is a small bug fix release. Here are the release notes:&lt;/p&gt;
+&lt;section id="new"&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;TFS-1615: Add DVDB version to IFO developer ID string&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;TFS-1610: Update DVDBuilder to use PrimoMpeg 1.0.6 and PrimoBurner 3.0.7&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="fixed"&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;TFS-1612: VideoRecorder x64 sample does not start&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;TFS-1611: IVideoRecorder::Write could fail with multiplexer error for valid MPEG-2 streams.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;/section&gt;
+</content>
+    <link href="https://blog.dvdbuilder.com/dvdbuilder-2-0-7-released/"/>
+    <summary>This is a small bug fix release. Here are the release notes:</summary>
+    <category term="news" label="news"/>
+    <category term="video-recording" label="video-recording"/>
+    <published>2010-03-26T00:00:00-07:00</published>
+  </entry>
+</feed>
